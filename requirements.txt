@@ -1,0 +1,6 @@
+geopandas>=0.14
+shapely>=2.0
+pyogrio>=0.7
+pandas>=2.0
+h5py>=3.9
+icepyx>=1.0
